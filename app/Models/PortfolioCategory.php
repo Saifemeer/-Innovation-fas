@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\SoftDeletes;
+
+class PortfolioCategory extends Model
+{
+    use SoftDeletes;
+
+    // Mass assignment allow karne ke liye
+    protected $fillable = [
+        'name',
+        'slug',
+    ];
+}
